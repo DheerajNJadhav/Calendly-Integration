@@ -1,0 +1,31 @@
+{
+  "clinic_name": "HealthCare Plus Clinic",
+  "timezone": "America/New_York",
+  "working_hours": {
+    "monday": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "tuesday": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "wednesday": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "thursday": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "friday": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "saturday": {
+      "start": "09:00",
+      "end": "12:00"
+    },
+    "sunday": null
+  }
+}

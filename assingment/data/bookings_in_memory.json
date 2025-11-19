@@ -1,0 +1,19 @@
+[
+  {
+    "booking_id": "APPT-EXAMPLE1",
+    "status": "confirmed",
+    "confirmation_code": "EX1234",
+    "details": {
+      "appointment_type": "consultation",
+      "date": "2024-01-15",
+      "start_time": "09:30",
+      "end_time": "10:00",
+      "patient": {
+        "name": "Existing Patient",
+        "email": "existing@example.com",
+        "phone": "+1-555-0000"
+      },
+      "reason": "Existing appointment"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What are your hours of operation?",
+    "answer": "We are open Mon-Fri 09:00-17:00, Sat 09:00-12:00."
+  },
+  {
+    "question": "What insurance do you accept?",
+    "answer": "We accept Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare."
+  },
+  {
+    "question": "What should I bring to my first visit?",
+    "answer": "Bring a photo ID, insurance card, and list of medications."
+  },
+  {
+    "question": "What is your cancellation policy?",
+    "answer": "Please cancel at least 24 hours prior to avoid a cancellation fee."
+  },
+  {
+    "question": "Do you have parking?",
+    "answer": "Yes, free parking is available behind the clinic."
+  }
+]
